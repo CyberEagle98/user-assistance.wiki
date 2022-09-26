@@ -15,7 +15,7 @@ Documentation here.
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
-![Cute Doggies!](https://github.com/CyberEagle98/user-assistance/blob/main/doggies_1.jpg
+![Cute Doggies!](https://github.com/CyberEagle98/user-assistance/blob/main/doggies_1.jpg)
 
 [johnfmerrill98@gmail.com](mailto:johnfmerrill98@gmail.com)
 
